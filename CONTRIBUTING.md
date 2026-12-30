@@ -38,7 +38,7 @@ See *Architecture* in the README. Rules of thumb: keep the engine, algorithms, d
 
 - Every bug fix gets a regression test; every feature gets tests.
 - Algorithm and statistics code must be covered by deterministic, hand-checkable cases.
-- Run `python -m pytest` before pushing; CI runs it on Python 3.10 and 3.12.
+- Run `python -m pytest` before pushing; CI runs it on Python 3.9 and 3.12.
 
 ## Pull requests
 
